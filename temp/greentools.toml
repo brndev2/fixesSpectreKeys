@@ -1,0 +1,36 @@
+[log]
+level = "info"
+
+[update]
+enabled = false
+
+[manifest]
+url = "manifestdex"
+timeout_resolve_ms = 5000
+timeout_connect_ms = 5000
+timeout_send_ms = 10000
+timeout_recv_ms = 10000
+
+[lua]
+paths = ["config/stplug-in", "config/lua"]
+
+[stats]
+enable_api = true
+
+[cloud]
+enabled = true
+
+[inject]
+path = "OnlineFix.dll"
+when_cmdline = "-onlinefix"
+
+[cef]
+enable_debugging = false
+devtools_port = 27183
+
+[presence]
+display = "spacewar"
+
+[collection]
+dynamic = false
+name = "Spectre"
